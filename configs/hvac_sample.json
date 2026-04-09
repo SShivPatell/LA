@@ -1,0 +1,55 @@
+{
+  "name": "Your HVAC Company Name",
+  "business_type": "hvac",
+  "tagline": "Your company tagline",
+  "phone": "555-000-0000",
+  "emergency_phone": "555-000-0001",
+  "email": "service@yourdomain.com",
+  "address": "123 Main St, Your City, State 00000",
+  "service_area": "Your city and surrounding 30-mile radius",
+  "technician_count": 3,
+
+  "business_hours": {
+    "monday":    {"open": "08:00", "close": "18:00"},
+    "tuesday":   {"open": "08:00", "close": "18:00"},
+    "wednesday": {"open": "08:00", "close": "18:00"},
+    "thursday":  {"open": "08:00", "close": "18:00"},
+    "friday":    {"open": "08:00", "close": "18:00"},
+    "saturday":  {"open": "09:00", "close": "15:00"},
+    "sunday":    {"closed": true}
+  },
+  "emergency_hours": "24/7 for emergencies",
+
+  "time_slots": ["08:00", "10:00", "12:00", "14:00", "16:00"],
+  "default_slot_duration": 120,
+
+  "services": [
+    {"name": "Diagnostic Visit",     "duration_minutes": 60,  "price_estimate": "$89"},
+    {"name": "AC Repair",            "duration_minutes": 120, "price_estimate": "$150-$500"},
+    {"name": "AC Installation",      "duration_minutes": 300, "price_estimate": "$2,500-$5,500"},
+    {"name": "Heating Repair",       "duration_minutes": 120, "price_estimate": "$150-$500"},
+    {"name": "Heating Installation", "duration_minutes": 300, "price_estimate": "$2,000-$4,500"},
+    {"name": "HVAC Maintenance",     "duration_minutes": 90,  "price_estimate": "$89-$150"},
+    {"name": "Duct Cleaning",        "duration_minutes": 180, "price_estimate": "$300-$600"}
+  ],
+
+  "emergency_services": [
+    "No heat in freezing weather",
+    "No AC in extreme heat",
+    "Gas smell or suspected gas leak",
+    "Carbon monoxide alarm triggered"
+  ],
+
+  "payment_methods": ["Cash", "Credit Card", "Check", "Financing available"],
+  "warranty": "1-year labor warranty; manufacturer warranty on parts",
+
+  "policies": {
+    "diagnostic_fee": "$89 — waived if repair is booked same visit",
+    "cancellation": "Please cancel at least 24 hours in advance"
+  },
+
+  "agent_notes": [
+    "Always ask for the service address.",
+    "Mention the diagnostic fee is waived when repair is booked same visit."
+  ]
+}

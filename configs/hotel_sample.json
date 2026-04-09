@@ -1,0 +1,81 @@
+{
+  "name": "Your Hotel Name",
+  "business_type": "hotel",
+  "tagline": "Your hotel tagline",
+  "phone": "555-000-0000",
+  "email": "reservations@yourdomain.com",
+  "address": "789 Grand Blvd, Your City, State 00000",
+  "star_rating": 3,
+  "total_rooms": 50,
+
+  "business_hours": {
+    "monday":    {"open": "00:00", "close": "23:59"},
+    "tuesday":   {"open": "00:00", "close": "23:59"},
+    "wednesday": {"open": "00:00", "close": "23:59"},
+    "thursday":  {"open": "00:00", "close": "23:59"},
+    "friday":    {"open": "00:00", "close": "23:59"},
+    "saturday":  {"open": "00:00", "close": "23:59"},
+    "sunday":    {"open": "00:00", "close": "23:59"}
+  },
+  "emergency_hours": "Front desk staffed 24/7",
+
+  "check_in_time": "15:00",
+  "check_out_time": "11:00",
+
+  "rooms": {
+    "single": {
+      "display_name": "Single Room",
+      "description": "Comfortable room with queen bed.",
+      "capacity": 1,
+      "rate_per_night": 89,
+      "count": 15,
+      "amenities": ["Queen bed", "TV", "Free WiFi", "En-suite bathroom"]
+    },
+    "double": {
+      "display_name": "Double Room",
+      "description": "Spacious room with two queen beds.",
+      "capacity": 2,
+      "rate_per_night": 119,
+      "count": 25,
+      "amenities": ["Two queen beds", "TV", "Free WiFi", "Mini-fridge", "En-suite bathroom"]
+    },
+    "suite": {
+      "display_name": "Suite",
+      "description": "Luxurious suite with separate living area.",
+      "capacity": 4,
+      "rate_per_night": 249,
+      "count": 10,
+      "amenities": ["King bed", "Separate living room", "Smart TV", "Free WiFi", "Mini-bar"]
+    }
+  },
+
+  "amenities": [
+    "Free High-Speed WiFi",
+    "Swimming Pool",
+    "Fitness Center",
+    "On-site Restaurant",
+    "Parking",
+    "Room Service"
+  ],
+
+  "services": [
+    {"name": "Room Booking",           "duration_minutes": 0, "price_estimate": "From $89/night"},
+    {"name": "Restaurant Reservation", "duration_minutes": 0, "price_estimate": "Complimentary"},
+    {"name": "Late Checkout",          "duration_minutes": 0, "price_estimate": "$30 if available"}
+  ],
+
+  "payment_methods": ["All major credit cards", "Debit cards", "Cash"],
+
+  "policies": {
+    "cancellation": "Free cancellation up to 48 hours before check-in.",
+    "pets": "No pets allowed.",
+    "smoking": "100% smoke-free property.",
+    "children": "Children 12 and under stay free."
+  },
+
+  "agent_notes": [
+    "Collect full name, phone, email, check-in/out dates, and number of guests before booking.",
+    "Mention free cancellation within 48 hours.",
+    "Proactively mention parking and pet policy."
+  ]
+}

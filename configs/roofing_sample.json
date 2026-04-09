@@ -1,0 +1,59 @@
+{
+  "name": "Your Roofing Company Name",
+  "business_type": "roofing",
+  "tagline": "Your company tagline",
+  "phone": "555-000-0000",
+  "emergency_phone": "555-000-0001",
+  "email": "info@yourdomain.com",
+  "address": "456 Oak Street, Your City, State 00000",
+  "service_area": "Your city and surrounding county",
+  "crew_count": 4,
+  "license": "Your State License Number",
+  "insurance": "Fully insured — $2M liability",
+
+  "business_hours": {
+    "monday":    {"open": "07:00", "close": "17:00"},
+    "tuesday":   {"open": "07:00", "close": "17:00"},
+    "wednesday": {"open": "07:00", "close": "17:00"},
+    "thursday":  {"open": "07:00", "close": "17:00"},
+    "friday":    {"open": "07:00", "close": "17:00"},
+    "saturday":  {"open": "08:00", "close": "14:00"},
+    "sunday":    {"closed": true}
+  },
+  "emergency_hours": "Emergency tarping available 24/7 after severe storms",
+
+  "time_slots": ["07:00", "09:00", "11:00", "13:00"],
+  "default_slot_duration": 120,
+
+  "services": [
+    {"name": "Free Roof Inspection",    "duration_minutes": 60,  "price_estimate": "Free"},
+    {"name": "Storm Damage Assessment", "duration_minutes": 90,  "price_estimate": "Free"},
+    {"name": "Roof Repair",             "duration_minutes": 180, "price_estimate": "$300-$1,500"},
+    {"name": "Roof Replacement",        "duration_minutes": 480, "price_estimate": "$8,000-$25,000"},
+    {"name": "Gutter Cleaning",         "duration_minutes": 120, "price_estimate": "$150-$350"},
+    {"name": "Gutter Installation",     "duration_minutes": 240, "price_estimate": "$1,000-$3,000"},
+    {"name": "Emergency Tarping",       "duration_minutes": 60,  "price_estimate": "$250-$600"}
+  ],
+
+  "emergency_services": [
+    "Active roof leak during rain",
+    "Storm damage — missing shingles or sections",
+    "Tree branch puncture",
+    "Structural sagging after storm"
+  ],
+
+  "payment_methods": ["Cash", "Check", "Credit Card", "Insurance claim assistance", "Financing available"],
+  "warranty": "10-year workmanship warranty; manufacturer material warranty",
+
+  "policies": {
+    "inspection": "Free no-obligation inspection and written estimate",
+    "insurance_claims": "We work directly with your insurance company",
+    "cancellation": "24-hour notice appreciated for appointments"
+  },
+
+  "agent_notes": [
+    "Always ask for property address and roof type.",
+    "For storm damage, mention FREE assessment and insurance claim assistance.",
+    "For active leaks, offer emergency tarping — available same day."
+  ]
+}
